@@ -6,7 +6,6 @@
        1. Create a repo named exactly  Adi-kute  (same as your username)
           — that is the special repo GitHub renders on your profile.
        2. Drop this README.md and the /assets folder into it.
-       3. Replace  your-email@example.com  with your real email.
      ================================================================ -->
 
 <div align="center">
@@ -135,7 +134,7 @@ More on the **[portfolio →](https://aditya-kute.netlify.app/)**
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-35E0D0?style=for-the-badge&logo=netlify&logoColor=EAF2FF&labelColor=0B1F38)](https://aditya-kute.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-9FC6FF?style=for-the-badge&logo=gmail&logoColor=EAF2FF&labelColor=0B1F38)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/Email-9FC6FF?style=for-the-badge&logo=gmail&logoColor=EAF2FF&labelColor=0B1F38)](mailto:aditya.a9432@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-7FA6D8?style=for-the-badge&logo=github&logoColor=EAF2FF&labelColor=0B1F38)](https://github.com/Adi-kute)
 
 </div>
