@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Aditya Kute - Cybersecurity, IoT and Embedded Systems">
+  <defs>
+    <pattern id="bpMinor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 L 0 20" fill="none" stroke="#6FA8FF" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <pattern id="bpMajor" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 100 0 L 0 0 L 0 100" fill="none" stroke="#6FA8FF" stroke-opacity="0.15" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" fill="#071527"/>
+  <rect width="1200" height="360" fill="url(#bpMinor)"/>
+  <rect width="1200" height="360" fill="url(#bpMajor)"/>
+
+  <rect x="14" y="14" width="1172" height="332" fill="none" stroke="#7FB2FF" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="24" y="24" width="1152" height="312" fill="none" stroke="#7FB2FF" stroke-opacity="0.22" stroke-width="1"/>
+
+  <g stroke="#35E0D0" stroke-opacity="0.85" stroke-width="1.5" fill="none">
+    <path d="M14 58 L14 14 L58 14"/>
+    <path d="M1142 14 L1186 14 L1186 58"/>
+    <path d="M1186 302 L1186 346 L1142 346"/>
+    <path d="M58 346 L14 346 L14 302"/>
+  </g>
+
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#5F87B8">
+    <text x="34" y="46">DOC. AK-PROFILE-001</text>
+    <text x="1166" y="46" text-anchor="end">REV A / SHEET 01</text>
+  </g>
+
+  <g fill="none" stroke="#8FBBFF" stroke-opacity="0.4" stroke-width="1.25">
+    <path d="M40 300 L240 300 L240 150 L320 150"/>
+    <path d="M40 250 L180 250 L180 200 L320 200"/>
+    <path d="M120 90 L120 150"/>
+  </g>
+  <g fill="none" stroke="#8FBBFF" stroke-opacity="0.4" stroke-width="1.25">
+    <path d="M1160 150 L1000 150 L1000 100 L880 100"/>
+    <path d="M1160 220 L1040 220 L1040 180 L880 180"/>
+  </g>
+
+  <g fill="#8FBBFF" fill-opacity="0.55">
+    <circle cx="240" cy="150" r="2.6"/>
+    <circle cx="180" cy="200" r="2.6"/>
+    <circle cx="1000" cy="100" r="2.6"/>
+    <circle cx="1040" cy="180" r="2.6"/>
+  </g>
+
+  <circle r="4" fill="#35E0D0">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M40 300 L240 300 L240 150 L320 150"/>
+  </circle>
+  <circle r="4" fill="#FFD166">
+    <animateMotion dur="9s" begin="1.2s" repeatCount="indefinite" path="M1160 150 L1000 150 L1000 100 L880 100"/>
+  </circle>
+
+  <g>
+    <circle cx="60" cy="320" r="4" fill="#35E0D0">
+      <animate attributeName="opacity" values="1;0.15;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="60" cy="336" r="4" fill="#FFD166">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="76" y="324" font-family="JetBrains Mono, Consolas, monospace" font-size="10" fill="#5F87B8">PWR</text>
+    <text x="76" y="340" font-family="JetBrains Mono, Consolas, monospace" font-size="10" fill="#5F87B8">TX</text>
+  </g>
+
+  <g font-family="JetBrains Mono, Consolas, monospace" text-anchor="middle">
+    <text x="600" y="158" fill="#EAF2FF" font-size="52" font-weight="700" letter-spacing="8">ADITYA KUTE</text>
+    <text x="600" y="196" fill="#9FC6FF" font-size="15" letter-spacing="3">CYBERSECURITY  //  IoT  //  EMBEDDED SYSTEMS</text>
+    <text x="600" y="224" fill="#5F87B8" font-size="12" letter-spacing="2">MUMBAI, INDIA  ·  ESP32  ·  BURP SUITE  ·  KALI LINUX</text>
+  </g>
+
+  <g>
+    <rect x="812" y="240" width="352" height="84" fill="#071527" fill-opacity="0.9" stroke="#7FB2FF" stroke-opacity="0.55"/>
+    <path d="M812 268 H1164 M812 296 H1164 M988 240 V324" fill="none" stroke="#7FB2FF" stroke-opacity="0.28"/>
+    <g font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9FC6FF">
+      <text x="824" y="258">PROJECT</text><text x="1000" y="258">PROFILE</text>
+      <text x="824" y="286">SHEET</text><text x="1000" y="286">01 / 01</text>
+      <text x="824" y="314">SCALE</text><text x="1000" y="314">1 : 1</text>
+    </g>
+  </g>
+</svg>

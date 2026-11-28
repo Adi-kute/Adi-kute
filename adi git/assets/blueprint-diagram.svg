@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="IoT pipeline and security workflow block diagram">
+  <defs>
+    <pattern id="dGridMinor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 L 0 20" fill="none" stroke="#6FA8FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <pattern id="dGridMajor" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 100 0 L 0 0 L 0 100" fill="none" stroke="#6FA8FF" stroke-opacity="0.13" stroke-width="1"/>
+    </pattern>
+    <marker id="dArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7FB2FF" fill-opacity="0.85"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="470" fill="#071527"/>
+  <rect width="1000" height="470" fill="url(#dGridMinor)"/>
+  <rect width="1000" height="470" fill="url(#dGridMajor)"/>
+  <rect x="12" y="12" width="976" height="446" fill="none" stroke="#7FB2FF" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <g font-family="JetBrains Mono, Consolas, monospace">
+    <text x="30" y="48" font-size="13" fill="#35E0D0" letter-spacing="2">01 / IoT PIPELINE</text>
+    <text x="30" y="68" font-size="10" fill="#5F87B8" letter-spacing="1">sense → transmit → store → visualize</text>
+
+    <text x="30" y="252" font-size="13" fill="#35E0D0" letter-spacing="2">02 / SECURITY WORKFLOW</text>
+    <text x="30" y="272" font-size="10" fill="#5F87B8" letter-spacing="1">map → probe → break → report</text>
+  </g>
+
+  <path d="M24 90 H968 M24 296 H968" stroke="#7FB2FF" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+
+  <circle r="4" fill="#35E0D0">
+    <animateMotion dur="9s" repeatCount="indefinite" path="M24 128 H968"/>
+  </circle>
+  <circle r="4" fill="#FFD166">
+    <animateMotion dur="11s" begin="1s" repeatCount="indefinite" path="M24 334 H968"/>
+  </circle>
+
+  <g fill="#0B1F38" stroke="#7FB2FF" stroke-opacity="0.75">
+    <rect x="24" y="90" width="176" height="76"/>
+    <rect x="216" y="90" width="176" height="76"/>
+    <rect x="408" y="90" width="176" height="76"/>
+    <rect x="600" y="90" width="176" height="76"/>
+    <rect x="792" y="90" width="176" height="76"/>
+    <rect x="24" y="296" width="176" height="76"/>
+    <rect x="216" y="296" width="176" height="76"/>
+    <rect x="408" y="296" width="176" height="76"/>
+    <rect x="600" y="296" width="176" height="76"/>
+    <rect x="792" y="296" width="176" height="76"/>
+  </g>
+
+  <g stroke="#7FB2FF" stroke-opacity="0.8" stroke-width="1.25" marker-end="url(#dArrow)">
+    <path d="M200 128 H212"/>
+    <path d="M392 128 H404"/>
+    <path d="M584 128 H596"/>
+    <path d="M776 128 H788"/>
+    <path d="M200 334 H212"/>
+    <path d="M392 334 H404"/>
+    <path d="M584 334 H596"/>
+    <path d="M776 334 H788"/>
+  </g>
+
+  <g font-family="JetBrains Mono, Consolas, monospace" text-anchor="middle">
+    <g fill="#4E7CB0" font-size="10">
+      <text x="112" y="106">01</text>
+      <text x="304" y="106">02</text>
+      <text x="496" y="106">03</text>
+      <text x="688" y="106">04</text>
+      <text x="880" y="106">05</text>
+      <text x="112" y="312">01</text>
+      <text x="304" y="312">02</text>
+      <text x="496" y="312">03</text>
+      <text x="688" y="312">04</text>
+      <text x="880" y="312">05</text>
+    </g>
+    <g fill="#EAF2FF" font-size="14" letter-spacing="1">
+      <text x="112" y="136">SENSORS</text>
+      <text x="304" y="136">ESP32 / MCU</text>
+      <text x="496" y="136">MQTT · Wi-Fi</text>
+      <text x="688" y="136">CLOUD · DB</text>
+      <text x="880" y="136">DASHBOARD</text>
+      <text x="112" y="342">ATTACK SURFACE</text>
+      <text x="304" y="342">RECON</text>
+      <text x="496" y="342">BURP SUITE</text>
+      <text x="688" y="342">KALI LINUX</text>
+      <text x="880" y="342">FINDINGS</text>
+    </g>
+    <g fill="#7FA6D8" font-size="10">
+      <text x="112" y="154">temp · motion</text>
+      <text x="304" y="154">embedded C</text>
+      <text x="496" y="154">pub / sub</text>
+      <text x="688" y="154">realtime sync</text>
+      <text x="880" y="154">live telemetry</text>
+      <text x="112" y="360">endpoints · API</text>
+      <text x="304" y="360">enumeration</text>
+      <text x="496" y="360">request tampering</text>
+      <text x="688" y="360">tooling OS</text>
+      <text x="880" y="360">report · fix</text>
+    </g>
+  </g>
+
+  <g stroke="#7FB2FF" stroke-opacity="0.5" fill="none">
+    <path d="M24 424 H968"/>
+    <path d="M24 418 V430 M968 418 V430 M496 418 V430"/>
+  </g>
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="10" fill="#5F87B8">
+    <text x="24" y="446">REF: AK-SYS-MAP-001</text>
+    <text x="496" y="446" text-anchor="middle">SCALE 1:1</text>
+    <text x="968" y="446" text-anchor="end">REV A</text>
+  </g>
+</svg>

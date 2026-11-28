@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="End of sheet">
+  <defs>
+    <pattern id="fGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 L 0 20" fill="none" stroke="#6FA8FF" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="130" fill="#071527"/>
+  <rect width="1200" height="130" fill="url(#fGrid)"/>
+  <path d="M0 20 H1200" stroke="#7FB2FF" stroke-opacity="0.5"/>
+  <path d="M0 110 H1200" stroke="#7FB2FF" stroke-opacity="0.25"/>
+
+  <g stroke="#7FB2FF" stroke-opacity="0.35">
+    <path d="M40 20 V30 M120 20 V30 M200 20 V30 M280 20 V30 M360 20 V30 M440 20 V30 M520 20 V30 M600 20 V30 M680 20 V30 M760 20 V30 M840 20 V30 M920 20 V30 M1000 20 V30 M1080 20 V30 M1160 20 V30"/>
+  </g>
+
+  <rect x="0" y="60" width="1200" height="2" fill="#35E0D0" opacity="0.28">
+    <animate attributeName="y" values="30;100;30" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <g font-family="JetBrains Mono, Consolas, monospace">
+    <text x="40" y="76" font-size="12" fill="#9FC6FF" letter-spacing="2">// END OF SHEET</text>
+    <text x="40" y="96" font-size="10" fill="#5F87B8" letter-spacing="1">CYBERSECURITY · IoT · EMBEDDED — MUMBAI, INDIA</text>
+    <text x="1160" y="76" font-size="12" fill="#9FC6FF" letter-spacing="2" text-anchor="end">ADITYA KUTE</text>
+    <text x="1160" y="96" font-size="10" fill="#5F87B8" letter-spacing="1" text-anchor="end">SHEET 01 / REV A / SCALE 1:1</text>
+  </g>
+</svg>
