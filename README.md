@@ -1,5 +1,6 @@
 <!-- ================================================================
      Aditya Kute · GitHub Profile README
+     Last updated: 2026-11-28
      Theme: engineering blueprint (design + IoT / embedded)
      ----------------------------------------------------------------
      SETUP
